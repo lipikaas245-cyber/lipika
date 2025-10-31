@@ -1,0 +1,22 @@
+#include<stdio.h>
+void main()
+{
+	int num, n,rem, rev=0;
+	
+	printf("enter the number ");
+	scanf("%d",&num);
+	for( n =num; n>0; n=n/10)
+	{
+		rem=n%10;
+		rev= rev+rem*rem*rem;
+	}
+	
+	if(rev==num)
+	{
+		printf("armstrong number= %d",rev);
+	}
+	else{
+	
+	printf("not a armstrong ");
+	}
+}
